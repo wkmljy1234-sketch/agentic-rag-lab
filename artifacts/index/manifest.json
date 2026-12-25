@@ -1,0 +1,10 @@
+{
+  "dataset": "mini_hotpot_closed_corpus",
+  "source": "hotpotqa/hotpot_qa:distractor",
+  "split": "validation",
+  "limit": 12,
+  "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "embedding_dimension": 384,
+  "document_count": 120
+}

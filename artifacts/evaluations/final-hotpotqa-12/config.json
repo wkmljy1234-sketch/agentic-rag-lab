@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-12-25T12:36:51.040871+00:00",
+  "dataset": "mini_hotpot_closed_corpus",
+  "dataset_note": "First validation rows from hotpotqa/hotpot_qa distractor; pooled contexts. Not an official leaderboard split.",
+  "question_count": 12,
+  "document_count": 120,
+  "chat_model": "deepseek-flash",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "methods": [
+    "direct",
+    "dense_rag",
+    "hybrid_rag",
+    "hybrid_rerank_rag",
+    "tool_agent",
+    "adaptive_rag"
+  ],
+  "top_k": 4,
+  "max_retrieval_rounds": 3,
+  "max_tool_rounds": 5,
+  "temperature": 0.0
+}
