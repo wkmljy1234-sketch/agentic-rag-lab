@@ -63,6 +63,17 @@ flowchart LR
 
 需要 Python 3.11 稳定版；首次运行会下载约几百 MB 的嵌入/重排模型，并调用 DeepSeek API。
 
+本工作区已经准备好依赖与模型缓存，因此可以直接使用便捷入口：
+
+```bash
+cd outputs/agentic-rag-lab
+./scripts/run_agent.sh \
+  "Were Scott Derrickson and Ed Wood of the same nationality?" \
+  --method adaptive_rag
+```
+
+其他问题、方法选择与批量实验命令如下。
+
 ```bash
 cd outputs/agentic-rag-lab
 
